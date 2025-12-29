@@ -1,0 +1,10 @@
+apple n 苹果
+banana n 香蕉
+cat n 猫
+dog n 狗
+elephant n 大象
+fish n 鱼
+goat n 山羊
+house n 房子
+island n 岛屿
+juice n 果汁

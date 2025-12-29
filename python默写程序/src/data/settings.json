@@ -1,0 +1,8 @@
+{
+  "onboarding_completed": true,
+  "quiz_count": 20,
+  "theme": "gradient_light",
+  "is_dev_ui_mode": false,
+  "show_borders": false,
+  "dev_channel": true
+}

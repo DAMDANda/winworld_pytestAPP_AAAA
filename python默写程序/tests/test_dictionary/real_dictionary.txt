@@ -1,0 +1,10 @@
+apple noun A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.
+banana noun An elongated curved tropical fruit that grows in bunches and has a creamy flesh and a smooth skin.
+cat noun An animal of the family Felidae:
+dog noun A mammal, Canis familiaris or Canis lupus familiaris, that has been domesticated for thousands of years, of highly variable appearance due to human breeding.
+elephant noun A mammal of the order Proboscidea, having a trunk, and two large ivory tusks jutting from the upper jaw.
+fish noun A cold-blooded vertebrate animal that lives in water, moving with the help of fins and breathing with gills.
+goat noun A mammal, Capra aegagrus hircus, and similar species of the genus Capra.
+house noun A structure built or serving as an abode of human beings.
+island noun A contiguous area of land, smaller than a continent, totally surrounded by water.
+juice noun A liquid from a plant, especially fruit.

@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2025-12-25 20:28:02",
+    "total_words": 20,
+    "correct_words": 15,
+    "accuracy": 75.0,
+    "time": 60
+  },
+  {
+    "date": "2025-12-24 20:28:02",
+    "total_words": 20,
+    "correct_words": 16,
+    "accuracy": 80.0,
+    "time": 65
+  },
+  {
+    "date": "2025-12-23 20:28:02",
+    "total_words": 20,
+    "correct_words": 17,
+    "accuracy": 85.0,
+    "time": 70
+  },
+  {
+    "date": "2025-12-22 20:28:02",
+    "total_words": 20,
+    "correct_words": 18,
+    "accuracy": 90.0,
+    "time": 75
+  },
+  {
+    "date": "2025-12-21 20:28:02",
+    "total_words": 20,
+    "correct_words": 19,
+    "accuracy": 95.0,
+    "time": 80
+  },
+  {
+    "date": "2025-12-20 20:28:02",
+    "total_words": 20,
+    "correct_words": 15,
+    "accuracy": 75.0,
+    "time": 85
+  },
+  {
+    "date": "2025-12-19 20:28:02",
+    "total_words": 20,
+    "correct_words": 16,
+    "accuracy": 80.0,
+    "time": 90
+  },
+  {
+    "date": "2025-12-18 20:28:02",
+    "total_words": 20,
+    "correct_words": 17,
+    "accuracy": 85.0,
+    "time": 95
+  },
+  {
+    "date": "2025-12-17 20:28:02",
+    "total_words": 20,
+    "correct_words": 18,
+    "accuracy": 90.0,
+    "time": 100
+  },
+  {
+    "date": "2025-12-16 20:28:02",
+    "total_words": 20,
+    "correct_words": 19,
+    "accuracy": 95.0,
+    "time": 105
+  }
+]
